@@ -1,0 +1,22 @@
+{
+  "Kshitij": {
+    "age": 25,
+    "photo": "/photos/kshitij.jpg"
+  },
+  "Aarav": {
+    "age": 22,
+    "photo": "/photos/aarav.jpg"
+  },
+  "Ananya": {
+    "age": 21,
+    "photo": "/photos/ananya.jpg"
+  },
+  "Meera": {
+    "age": 24,
+    "photo": "/photos/meera.jpg"
+  },
+  "Aprameya": {
+    "age": "22",
+    "photo": "/photos/Aprameya.png"
+  }
+}
